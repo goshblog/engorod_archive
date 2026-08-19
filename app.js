@@ -1,6 +1,6 @@
 (function(){
   const script=document.currentScript;
-  const ROOT=new URL("../",script.src);
+  const ROOT=new URL("./",script.src);
   const records=()=>window.VENDINX_ARCHIVE||[];
   const url=p=>new URL(p,ROOT).href;
   const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"})[c]);
